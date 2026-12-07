@@ -95,3 +95,11 @@ var khalida = new
 </p>
 
 </div>
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img width="95%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Xalidaa&bg_color=211B35&color=C4B5FD&line=A78BFA&point=F5F3FF&area=true&area_color=A78BFA&hide_border=true&radius=12"
+    alt="Contribution Graph" />
+</p>
