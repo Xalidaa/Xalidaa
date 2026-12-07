@@ -1,6 +1,6 @@
 # 👋 Hello World, I'm Khalida!
 <div align="center">
-  <img src="./github_banner.png" alt="Khalida Hajizada Banner" width="100%"/>
+  <img src="./assets/github_banner.png" alt="Khalida Hajizada Banner" width="100%"/>
 </div>
 
 <div align="center">
@@ -69,17 +69,17 @@ var khalida = new
 ### Languages & Frameworks
 
 <img src="https://skillicons.dev/icons?i=cs,python,js,dotnet,nodejs,html,css,bootstrap&theme=dark" height="48" />
-<img src="./ef-core.svg" width="48" height="48" alt="EF Core" />
+<img src="./assets/icons/ef-core.svg" width="48" height="48" alt="EF Core" />
 
 ### Databases
 
 <img src="https://skillicons.dev/icons?i=postgres,sqlite&theme=dark" height="48" />
-<img src="./sql-server.svg" width="48" height="48" alt="SQL Server" />
+<img src="./assets/icons/sql-server.svg" width="48" height="48" alt="SQL Server" />
 
 ### Tools & Technologies
 
 <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode&theme=dark" height="48" />
-<img src="./openai-api.svg" width="48" height="48" alt="OpenAI API" />
+<img src="./assets/icons/openai-api.svg" width="48" height="48" alt="OpenAI API" />
 
 </div>
 
