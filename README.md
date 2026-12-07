@@ -50,3 +50,14 @@ var khalida = new
     LongTermGoal = "Software Engineer"
 };
 ```
+
+## 🌐 Connect with Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-A78BFA?style=for-the-badge&logo=linkedin&logoColor=211B35)](https://www.linkedin.com/in/khalida-hajizada-2a89192bb/)
+[![Instagram](https://img.shields.io/badge/Instagram-D8B4FE?style=for-the-badge&logo=instagram&logoColor=211B35)](https://www.instagram.com/dev_khalida)
+[![YouTube](https://img.shields.io/badge/YouTube-F0ABFC?style=for-the-badge&logo=youtube&logoColor=211B35)](www.youtube.com/@devKhalida)
+[![Gmail](https://img.shields.io/badge/Gmail-C4B5FD?style=for-the-badge&logo=gmail&logoColor=211B35)](mailto:hacizadexalide@gmail.com)
+
+</div>
