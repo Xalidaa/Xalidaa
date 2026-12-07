@@ -1,0 +1,32 @@
+name: Update Contribution Graph
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Generate Contribution Graph
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: Xalidaa
+          options: bg_color=211B35&color=C4B5FD&line=A78BFA&point=F5F3FF&area=true&area_color=A78BFA&hide_border=true&radius=12&hide_title=true
+          output_path: dist/activity-graph.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish Graph
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: activity-graph
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
