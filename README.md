@@ -68,20 +68,17 @@ var khalida = new
 
 ### Languages & Frameworks
 
-<img src="https://skillicons.dev/icons?i=cs,python,js,dotnet,nodejs,html,css,bootstrap&theme=dark" />
-
-![EF Core](https://img.shields.io/badge/Entity_Framework_Core-211B35?style=for-the-badge&logoColor=C4B5FD)
+<img src="https://skillicons.dev/icons?i=cs,python,js,dotnet,nodejs,html,css,bootstrap&theme=dark" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/entityframeworkcore/entityframeworkcore-original.svg" height="48" alt="EF Core" />
 
 ### Databases
 
-<img src="https://skillicons.dev/icons?i=postgres,sqlite&theme=dark" />
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-211B35?style=for-the-badge&logoColor=C4B5FD)
+<img src="https://skillicons.dev/icons?i=postgres,sqlite&theme=dark" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" alt="SQL Server" />
 
 ### Tools & Technologies
 
-<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode&theme=dark" />
-
-![OpenAI](https://img.shields.io/badge/OpenAI-211B35?style=for-the-badge&logo=openai&logoColor=C4B5FD)
+<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode&theme=dark" height="48" />
+<img src="https://cdn.simpleicons.org/openai/A78BFA" height="48" alt="OpenAI" />
 
 </div>
