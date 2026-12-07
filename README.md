@@ -104,3 +104,10 @@ var khalida = new
     alt="Contribution Graph" />
 </p>
 
+## ✍️ Random Dev Quote
+
+<p align="center">
+  <img width="75%"
+    src="https://readme-daily-quotes.vercel.app/api?category=programming&bg_color=211B35&quote_color=C4B5FD&author_color=DDD6FE&accent_color=A78BFA&border_width=0&border_radius=12"
+    alt="Random Dev Quote" />
+</p>
