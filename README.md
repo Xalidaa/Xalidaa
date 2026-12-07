@@ -79,6 +79,9 @@ var khalida = new
 ### Tools & Technologies
 
 <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode&theme=dark" height="48" />
-<img src="https://cdn.simpleicons.org/openai/A78BFA" height="48" alt="OpenAI" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/OpenAI_API-211B35?style=for-the-badge&logo=openai&logoColor=C4B5FD" alt="OpenAI API" />
 
 </div>
