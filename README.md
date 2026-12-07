@@ -82,3 +82,16 @@ var khalida = new
 <img src="./openai-api.svg" width="48" height="48" alt="OpenAI API" />
 
 </div>
+
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Xalidaa&show_icons=true&hide_border=true&bg_color=211B35&title_color=C4B5FD&icon_color=A78BFA&text_color=DDD6FE&border_radius=12" alt="GitHub Stats" />
+
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xalidaa&layout=compact&hide_border=true&bg_color=211B35&title_color=C4B5FD&text_color=DDD6FE&border_radius=12" alt="Most Used Languages" />
+
+<img width="65%" src="https://streak-stats.demolab.com?user=Xalidaa&hide_border=true&background=211B35&ring=A78BFA&fire=C4B5FD&currStreakLabel=A78BFA&sideLabels=C4B5FD&dates=DDD6FE&currStreakNum=F5F3FF&sideNums=F5F3FF&border_radius=12" alt="GitHub Streak" />
+
+</div>
