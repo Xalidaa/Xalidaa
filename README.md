@@ -17,3 +17,36 @@ I'm a **Backend Developer** focused on building scalable, reliable and intellige
 - ⚡ Focused on performance, scalability and code quality
 - 🚀 Participating in hackathons and collaborative projects
 - 🌱 Continuously learning and experimenting with new technologies
+
+
+
+```csharp
+var khalida = new
+{
+    Role = "Backend Developer",
+    BasedIn = "Baku, Azerbaijan",
+
+    WhatIBuild = new[]
+    {
+        "RESTful APIs",
+        "AI-Powered Applications",
+        "Backend Systems"
+    },
+
+    HowIWork = new[]
+    {
+        "Think systematically",
+        "Design before implementing",
+        "Write maintainable code"
+    },
+
+    OpenTo = new[]
+    {
+        "Open-Source Contributions",
+        "Collaborative Projects",
+        "New Opportunities"
+    },
+
+    LongTermGoal = "Software Engineer"
+};
+```
