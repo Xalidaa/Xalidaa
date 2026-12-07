@@ -87,7 +87,7 @@ var khalida = new
 
 <div align="center">
 
-<img src="./profile/stats.svg" height="170" alt="GitHub Stats" />
+<img src="https://raw.githubusercontent.com/Xalidaa/Xalidaa/main/profile/stats.svg?v=2" height="170" alt="GitHub Stats" />
 <img src="./profile/top-langs.svg" height="170" alt="Most Used Languages" />
 
 <p>
