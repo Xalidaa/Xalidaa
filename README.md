@@ -61,3 +61,27 @@ var khalida = new
 [![Gmail](https://img.shields.io/badge/Gmail-C4B5FD?style=for-the-badge&logo=gmail&logoColor=211B35)](mailto:hacizadexalide@gmail.com)
 
 </div>
+
+## 💻 Tech Stack
+
+<div align="center">
+
+### Languages & Frameworks
+
+<img src="https://skillicons.dev/icons?i=cs,python,js,dotnet,nodejs,html,css,bootstrap&theme=dark" />
+
+![EF Core](https://img.shields.io/badge/Entity_Framework_Core-211B35?style=for-the-badge&logoColor=C4B5FD)
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,sqlite&theme=dark" />
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-211B35?style=for-the-badge&logoColor=C4B5FD)
+
+### Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode&theme=dark" />
+
+![OpenAI](https://img.shields.io/badge/OpenAI-211B35?style=for-the-badge&logo=openai&logoColor=C4B5FD)
+
+</div>
